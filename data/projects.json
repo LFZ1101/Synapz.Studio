@@ -170,6 +170,140 @@
     "updatedAt": "2026-10-06"
   },
   {
+    "slug": "urban-side",
+    "name": "Urban Side",
+    "client": "Urban Side",
+    "segment": "E-commerce",
+    "year": 2025,
+    "summary": "E-commerce Shopify de streetwear em Apucarana — curadoria, catálogo e jornada de compra com estética urbana minimalista.",
+    "cover": "/media/projects/web/urban-side/cover.webp",
+    "coverAlt": "Urban Side — home Take Your Side",
+    "services": [
+      "E-commerce",
+      "Sites"
+    ],
+    "featured": true,
+    "published": true,
+    "context": "",
+    "problem": "",
+    "objective": "",
+    "strategy": "",
+    "creativeDirection": "",
+    "design": "",
+    "development": "",
+    "deliverables": [
+      "Loja Shopify",
+      "Home e coleções",
+      "Catálogo de produtos"
+    ],
+    "gallery": [
+      {
+        "src": "/media/projects/web/urban-side/1.webp",
+        "alt": "Urban Side — home Take Your Side. Wear It."
+      },
+      {
+        "src": "/media/projects/web/urban-side/2.webp",
+        "alt": "Urban Side — página de coleção"
+      },
+      {
+        "src": "/media/projects/web/urban-side/3.webp",
+        "alt": "Urban Side — vitrine masculino"
+      },
+      {
+        "src": "/media/projects/web/urban-side/4.webp",
+        "alt": "Urban Side — produto 1"
+      },
+      {
+        "src": "/media/projects/web/urban-side/5.webp",
+        "alt": "Urban Side — produto 2"
+      },
+      {
+        "src": "/media/projects/web/urban-side/6.webp",
+        "alt": "Urban Side — produto 3"
+      },
+      {
+        "src": "/media/projects/web/urban-side/7.webp",
+        "alt": "Urban Side — produto 4"
+      }
+    ],
+    "results": [],
+    "externalUrl": "https://urbanside.com.br",
+    "updatedAt": "2026-12-18"
+  },
+  {
+    "slug": "kings-ranch",
+    "name": "Kings Ranch",
+    "client": "Kings Ranch",
+    "segment": "E-commerce",
+    "year": 2025,
+    "summary": "Site e e-commerce western lifestyle — narrativa de marca, coleções e experiência de compra com identidade própria.",
+    "cover": "/media/projects/web/kings-ranch/cover.webp",
+    "coverAlt": "Kings Ranch — home Sua vida. Do seu jeito.",
+    "services": [
+      "E-commerce",
+      "Sites"
+    ],
+    "featured": true,
+    "published": true,
+    "context": "",
+    "problem": "",
+    "objective": "",
+    "strategy": "",
+    "creativeDirection": "",
+    "design": "",
+    "development": "",
+    "deliverables": [
+      "Site institucional + loja",
+      "Home e coleções",
+      "Páginas de produto"
+    ],
+    "gallery": [
+      {
+        "src": "/media/projects/web/kings-ranch/1.webp",
+        "alt": "Kings Ranch — hero Sua vida. Do seu jeito."
+      },
+      {
+        "src": "/media/projects/web/kings-ranch/2.webp",
+        "alt": "Kings Ranch — seção de produtos"
+      },
+      {
+        "src": "/media/projects/web/kings-ranch/3.webp",
+        "alt": "Kings Ranch — vitrine"
+      },
+      {
+        "src": "/media/projects/web/kings-ranch/4.webp",
+        "alt": "Kings Ranch — manifesto"
+      },
+      {
+        "src": "/media/projects/web/kings-ranch/5.webp",
+        "alt": "Kings Ranch — coleções"
+      },
+      {
+        "src": "/media/projects/web/kings-ranch/6.webp",
+        "alt": "Kings Ranch — campanha piloto"
+      },
+      {
+        "src": "/media/projects/web/kings-ranch/7.webp",
+        "alt": "Kings Ranch — campanha"
+      },
+      {
+        "src": "/media/projects/web/kings-ranch/8.webp",
+        "alt": "Kings Ranch — editorial de bonés"
+      },
+      {
+        "src": "/media/projects/web/kings-ranch/9.webp",
+        "alt": "Kings Ranch — camiseta Signature"
+      },
+      {
+        "src": "/media/projects/web/kings-ranch/10.webp",
+        "alt": "Kings Ranch — camiseta The New West"
+      }
+    ],
+    "results": [],
+    "externalUrl": "https://kingsranch.com.br",
+    "updatedAt": "2026-12-18"
+  },
+  {
     "slug": "cheetos-sweetos",
     "name": "Cheetos Sweetos",
     "segment": "Manipulação digital",
@@ -606,6 +740,44 @@
     ],
     "results": [],
     "updatedAt": "2026-10-06"
+  },
+  {
+    "slug": "ceriani-cidade-jardim",
+    "name": "Condomínio Cidade Jardim",
+    "client": "Ceriani Craveiro Imóveis",
+    "segment": "Edição de vídeo",
+    "year": 2025,
+    "summary": "Vídeo imobiliário do Condomínio Cidade Jardim — tour vertical com áreas comuns, entrada e proposta de valor da Ceriani Craveiro.",
+    "cover": "/media/projects/video/ceriani-cidade-jardim/cover.webp",
+    "coverAlt": "Ceriani Craveiro — Condomínio Cidade Jardim",
+    "services": [
+      "Edição de vídeo",
+      "Arquitetura e imobiliário"
+    ],
+    "featured": true,
+    "published": true,
+    "context": "",
+    "problem": "",
+    "objective": "",
+    "strategy": "",
+    "creativeDirection": "",
+    "design": "",
+    "development": "",
+    "deliverables": [
+      "Vídeo de apresentação vertical",
+      "Legendas e identidade Ceriani Craveiro"
+    ],
+    "gallery": [
+      {
+        "video": "/media/projects/video/ceriani-cidade-jardim/apresentacao.mp4",
+        "poster": "/media/projects/video/ceriani-cidade-jardim/apresentacao.poster.webp",
+        "alt": "Condomínio Cidade Jardim — apresentação",
+        "caption": "Condomínio Cidade Jardim — Ceriani Craveiro Imóveis",
+        "note": "Tour audiovisual do empreendimento com entrada, piscina e áreas comuns, reforçando a proposta imobiliária da Ceriani Craveiro."
+      }
+    ],
+    "results": [],
+    "updatedAt": "2026-12-18"
   },
   {
     "slug": "edificio-sao-jose",

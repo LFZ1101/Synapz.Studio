@@ -19,6 +19,12 @@ export const clients: ClientLogo[] = [
     published: true,
   },
   {
+    id: "urban-side",
+    name: "Urban Side",
+    logo: "/media/clients/urban-side.png",
+    published: true,
+  },
+  {
     id: "emporio-verona",
     name: "Empório Verona Vet Care",
     logo: "/media/clients/emporio-verona.png",
