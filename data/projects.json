@@ -170,64 +170,6 @@
     "updatedAt": "2026-10-06"
   },
   {
-    "slug": "dunamis-wear",
-    "name": "Dunamis Wear",
-    "client": "Dunamis Wear",
-    "segment": "E-commerce",
-    "year": 2025,
-    "summary": "E-commerce de moda premium com estética dark luxury — hero cinematográfico, catálogo limpo e jornada de compra focada em presença.",
-    "cover": "/media/projects/web/dunamis/cover.webp",
-    "coverAlt": "Dunamis Wear — home Além do Comum",
-    "services": [
-      "E-commerce",
-      "Sites"
-    ],
-    "featured": true,
-    "published": true,
-    "context": "",
-    "problem": "",
-    "objective": "",
-    "strategy": "",
-    "creativeDirection": "",
-    "design": "",
-    "development": "",
-    "deliverables": [
-      "Interface de e-commerce",
-      "Hero e vitrine",
-      "Páginas de produto"
-    ],
-    "gallery": [
-      {
-        "src": "/media/projects/web/dunamis/1.webp",
-        "alt": "Dunamis Wear — página inicial Além do Comum",
-        "caption": "Hero da home — Além do Comum"
-      },
-      {
-        "src": "/media/projects/web/dunamis/2.webp",
-        "alt": "Dunamis Wear — tela 2"
-      },
-      {
-        "src": "/media/projects/web/dunamis/3.webp",
-        "alt": "Dunamis Wear — tela 3"
-      },
-      {
-        "src": "/media/projects/web/dunamis/4.webp",
-        "alt": "Dunamis Wear — tela 4"
-      },
-      {
-        "src": "/media/projects/web/dunamis/5.webp",
-        "alt": "Dunamis Wear — tela 5"
-      },
-      {
-        "src": "/media/projects/web/dunamis/6.webp",
-        "alt": "Dunamis Wear — tela 6"
-      }
-    ],
-    "results": [],
-    "externalUrl": "https://dunamiswear.com.br/",
-    "updatedAt": "2026-10-06"
-  },
-  {
     "slug": "cheetos-sweetos",
     "name": "Cheetos Sweetos",
     "segment": "Manipulação digital",

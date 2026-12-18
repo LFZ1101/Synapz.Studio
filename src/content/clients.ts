@@ -19,12 +19,6 @@ export const clients: ClientLogo[] = [
     published: true,
   },
   {
-    id: "dunamis-wear",
-    name: "Dunamis Wear",
-    logo: "/media/clients/dunamis-wear.png",
-    published: true,
-  },
-  {
     id: "emporio-verona",
     name: "Empório Verona Vet Care",
     logo: "/media/clients/emporio-verona.png",
